@@ -15,45 +15,4 @@ class Program
         Console.WriteLine("Le pays du réalisateur est : " + d1.GetCountry());
     }
 }
-class Movie
-{
-    private string title;
-    private double duration;
-    public Movie(string t, double d)
-    {
-        title = t;
-        duration = d;
-    }
-    public string GetTitle()
-    {
-        return title;
-    }
-    public double GetDuration()
-    {
-        return duration;
-    }
-}
-class Director
-{
-    private string firstName;
-    private string lastName;
-    private string country;
-    public Director(string fn, string ln, string c)
-    {
-        firstName = fn;
-        lastName = ln;
-        country = c;
-    }
-    public string GetFirstName()
-    {
-        return firstName;
-    }
-    public string GetLastName()
-    {
-        return lastName;
-    }
-    public string GetCountry()
-    {
-        return country;
-    }
-}
+
