@@ -13,6 +13,12 @@ class Movie
         duration = d;
         Director director = d1;
     }
+    public Movie(string t, double d, Studio s1)
+    {
+        title = t;
+        duration = d;
+        Studio studio = s1;
+    }
     public string GetTitle()
     {
         return title;

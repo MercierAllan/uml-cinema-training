@@ -29,6 +29,18 @@ class Program
         {
             Console.WriteLine("- " + m.GetTitle());
         }   
+
+        Studio s1 = new Studio("Warner Bros", "Los Angeles");
+        Movie m3 = new Movie("The Dark Knight", 2.3, s1);
+        Movie m4 = new Movie("The Dark Knight Rises", 2.4, s1);
+        Playlist p2 = new Playlist("Films de super-héros");
+        p2.AddMovie(m3);
+        p2.AddMovie(m4);
+        Console.WriteLine("Le nom des studios par film de la playlist sont : ");
+        foreach (Movie m in p2.GetMovies())
+        {
+            Console.WriteLine("- " + m.GetTitle() + " : " + s1.GetName() + " à " + s1.GetCity());
+        }
     }
 }
 
