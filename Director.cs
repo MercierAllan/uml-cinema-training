@@ -9,6 +9,11 @@ class Director
         lastName = ln;
         country = c;
     }
+    public Director (string fn, string ln)
+    {
+        firstName = fn;
+        lastName = ln;
+    }
     public string GetFirstName()
     {
         return firstName;
