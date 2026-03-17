@@ -13,6 +13,7 @@ class Director
     {
         firstName = fn;
         lastName = ln;
+        country = "";
     }
     public string GetFirstName()
     {
