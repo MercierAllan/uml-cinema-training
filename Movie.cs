@@ -1,3 +1,5 @@
+using System.Runtime.CompilerServices;
+
 class Movie
 {
     private string title;
@@ -23,8 +25,16 @@ class Movie
     {
         return title;
     }
+    public void SetTitle(string t)
+    {
+        title = t;
+    }
     public double GetDuration()
     {
         return duration;
+    }
+    public void SetDuration(double d)
+    {
+        duration = d;
     }
 }

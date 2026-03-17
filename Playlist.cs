@@ -18,9 +18,17 @@ class Playlist
     {
         return name;
     }
+    public void SetName(string n)
+    {
+        name = n;
+    }
 
     public List<Movie> GetMovies()
     {
         return movies;
+    }
+    public void SetMovies(List<Movie> m)
+    {
+        movies = m;
     }
 }

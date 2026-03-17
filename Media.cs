@@ -11,8 +11,16 @@ class Media
     {
         return title;
     }
+    public void SetTitle(string t)
+    {
+        title = t;
+    }
     public double GetDuration()
     {
         return duration;
+    }
+    public void SetDuration(double d)
+    {
+        duration = d;
     }
 }

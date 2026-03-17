@@ -46,6 +46,18 @@ class Program
         Console.WriteLine("Le nom de la série est : " + sr1.GetTitle());
         Console.WriteLine("Le nombre de saisons de la série est : " + sr1.GetSeasonCount());
         Console.WriteLine("Le nombre d'épisodes par saison de la série est : " + sr1.GetDuration());
+
+        Viewer v1 = new Viewer("Alice", "Hughes", "alice.hughes@example.com");
+        Studio s2 = new Studio("Universal Pictures", "New York");
+        Movie m5 = new Movie("Jurassic Park", 2.1, s2);
+        Movie m6 = new Movie("The Lost World", 2.2, s2);
+        Console.WriteLine("Le nom du spectateur est : " + v1.GetFirstName() + " " + v1.GetLastName());
+        Console.WriteLine("L'email du spectateur est : " + v1.GetEmail());
+        Console.WriteLine("Le nom des studios par film de la playlist sont : ");
+        Console.WriteLine("- " + m5.GetTitle() + " : " + s2.GetName() + " à " + s2.GetCity());
+        Console.WriteLine("- " + m6.GetTitle() + " : " + s2.GetName() + " à " + s2.GetCity());
+        WatchList w1 = new WatchList("Films à regarder", v1.GetFirstName() + " " + v1.GetLastName(), m5.GetTitle() + ", " + m6.GetTitle());
+        w1.DisplayMovie();
     }
 }
 

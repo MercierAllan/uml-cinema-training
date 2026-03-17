@@ -11,8 +11,16 @@ class Studio
     {
         return name;
     }
+    public void SetName(string n)
+    {
+        name = n;
+    }
     public string GetCity()
     {
         return city;
+    }
+    public void SetCity(string c)
+    {
+        city = c;
     }
 }
