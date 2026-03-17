@@ -41,6 +41,11 @@ class Program
         {
             Console.WriteLine("- " + m.GetTitle() + " : " + s1.GetName() + " à " + s1.GetCity());
         }
+
+        Series sr1 = new Series("Game of Thrones", 12, 8);
+        Console.WriteLine("Le nom de la série est : " + sr1.GetTitle());
+        Console.WriteLine("Le nombre de saisons de la série est : " + sr1.GetSeasonCount());
+        Console.WriteLine("Le nombre d'épisodes par saison de la série est : " + sr1.GetDuration());
     }
 }
 
